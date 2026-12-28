@@ -1,14 +1,10 @@
 # Teodor Cotovanu
 
-**I build AI products and win hackathons with them.** Software and AI engineer, Computer Science student at Babeș-Bolyai University in Cluj-Napoca, Romania.
+**I build AI products and win hackathons with them.**
 
-🥇 1st at CASSINI Hackathon Romania · 🌍 9th in the world at the Cloudflight Coding Contest · 🚀 Co-founder and CTO of Resto
+Computer Science student, year 2, at Babeș-Bolyai University in Cluj-Napoca, Romania. Co-founder and CTO of Resto.
 
 **[Website](https://theosux.github.io/)** · **[About me](https://theosux.github.io/about/)** · **[CV](https://theosux.github.io/cv/)** · **[LinkedIn](https://www.linkedin.com/in/teodor-cotovanu)**
-
-<a href="https://github.com/Theosux/animation-framework"><img src="https://raw.githubusercontent.com/Theosux/animation-framework/main/docs/demo.gif" alt="A cartoon scene rendered by my Animation Framework, drawn entirely by code" width="100%"></a>
-
-<sub>Rendered by my own animation engine. Every pixel is code.</sub>
 
 ## Projects
 
@@ -32,15 +28,26 @@
 
 ## Contests and hackathons
 
-| Result | Contest | What we built |
-|---|---|---|
-| 🥇 **1st of 19 teams** | 12th CASSINI Hackathon Romania (EUSPA), Nov 2026 | [Phage](https://phage.space), €2,000 and a place in the European final ([press](https://business-review.eu/tech/it/team-phage-wins-first-prize-worth-e2000-with-a-technology-that-detects-errors-and-attacks-on-gnss-signals-304046)) |
-| 🥈 **2nd in Cluj, 11th in the world** | Cloudflight Coding Contest Data/AI, Oct 2026 | [AI autopilot and a self-taught game bot](https://github.com/Theosux/ccc-ai-engineer-data-ai) |
-| 🥉 **3rd in Cluj, 9th in the world** | Cloudflight Coding Contest Classic, Oct 2026 | [AI agents that solve levels](https://github.com/Theosux/ccc-ai-engineer-classic) |
-| 🏅 **Finalist, top 21** | HACKSTAGE, Dec 2026 | [Beach, Please! Rewind](https://bp-rewind.vercel.app): festival films from fans' own clips |
-| Built in a weekend | NASA Space Apps Challenge, Nov 2026 | [burnrate](https://burnrate.website): every NASA microgravity flame test, traced to its source |
-| Built in 48 hours | BANK/RUPT fintech hackathon, Nov 2026 | SteadyPlan: instalment plans for dental clinics |
-| Built in a weekend | Craiova Hackathon, Oct 2025 | [SmoothAIOperator](https://github.com/Theosux/frontend-for-hackathon): an AI control room for CNC factories |
+**12th CASSINI Hackathon Romania (EUSPA)**, November 2026<br>
+Won first place out of 19 teams with [Phage](https://phage.space): €2,000 and a place in the European final. [Press](https://business-review.eu/tech/it/team-phage-wins-first-prize-worth-e2000-with-a-technology-that-detects-errors-and-attacks-on-gnss-signals-304046)
+
+**Cloudflight Coding Contest, Data/AI**, October 2026<br>
+2nd in Cluj, 11th in the world, with [an AI autopilot and a self-taught game bot](https://github.com/Theosux/ccc-ai-engineer-data-ai).
+
+**Cloudflight Coding Contest, Classic**, October 2026<br>
+3rd in Cluj, 9th in the world, with [AI agents that solve the levels](https://github.com/Theosux/ccc-ai-engineer-classic).
+
+**HACKSTAGE**, December 2026<br>
+Finalist, top 21, with [Beach, Please! Rewind](https://bp-rewind.vercel.app): festival films made from fans' own clips.
+
+**NASA Space Apps Challenge**, November 2026<br>
+[burnrate](https://burnrate.website): every NASA microgravity flame test, traced to its source.
+
+**BANK/RUPT fintech hackathon**, November 2026<br>
+SteadyPlan: instalment plans for dental clinics.
+
+**Craiova Hackathon**, October 2025<br>
+[SmoothAIOperator](https://github.com/Theosux/frontend-for-hackathon): an AI control room for CNC factories.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
